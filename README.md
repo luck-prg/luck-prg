@@ -13,18 +13,18 @@ shipping, so that knowledge turns into tools people actually use.
 
 ## Currently building
 
+[![Ray — tu agente de búsqueda laboral](assets/ray-banner.png)](https://www.rayagent.io)
+
+**[Ray](https://www.rayagent.io)** — A job-search agent: you build your profile in a single call and Ray brings you
+opportunities tailored to you, matching your profile against open roles. Voice agents, LLMs, recommendations,
+Next.js, TypeScript, Node.js, Python and Supabase.
+
 [![Ágora — focus groups con agentes sintéticos](assets/agora-banner.png)](https://www.agorasynth.com/)
 
 **[Ágora](https://www.agorasynth.com/)** — My university thesis: a platform that validates business ideas through simulated focus
 groups, run by synthetic agents built on synthetic data. Instead of waiting weeks for real panel
 research, you get a structured, multi-perspective read on your idea in minutes. Multi-agent
 orchestration, RAG, synthetic data generation and LLM evaluation.
-
-[![Aplicar](assets/aplicar-banner-dark.png)](https://www.aplicarapp.com/)
-
-**[Aplicar](https://www.aplicarapp.com/)** — A job-hunting platform for the Argentine market: it finds relevant openings and applies
-for you, adapting your profile, CV and cover letter to each role so you show up as the strongest
-possible candidate. Node.js, TypeScript, Express, Supabase, LLM agents, scraping and ATS autofill.
 
 ## Speaking and writing
 
@@ -74,19 +74,18 @@ gente use de verdad.
 
 ### En qué estoy trabajando
 
+[![Ray — tu agente de búsqueda laboral](assets/ray-banner.png)](https://www.rayagent.io)
+
+**[Ray](https://www.rayagent.io)** — Un agente de búsqueda laboral: armás tu perfil en una llamada y Ray te trae
+oportunidades a tu medida, cruzando tu perfil con las ofertas abiertas. Agentes de voz, LLMs, recomendaciones,
+Next.js, TypeScript, Node.js, Python y Supabase.
+
 [![Ágora — focus groups con agentes sintéticos](assets/agora-banner.png)](https://www.agorasynth.com/)
 
 **[Ágora](https://www.agorasynth.com/)** — Mi tesis y proyecto final de la universidad: una plataforma que valida ideas de negocio
 mediante focus groups simulados, con agentes sintéticos construidos sobre datos sintéticos. En lugar
 de esperar semanas por un panel real, obtenés una lectura estructurada y multi-perspectiva de tu idea
 en minutos. Orquestación multi-agente, RAG, generación de datos sintéticos y evaluación de LLMs.
-
-[![Aplicar](assets/aplicar-banner-dark.png)](https://www.aplicarapp.com/)
-
-**[Aplicar](https://www.aplicarapp.com/)** — Una plataforma de búsqueda laboral para el mercado argentino: encuentra ofertas
-relevantes y se postula por vos, adaptando tu perfil, CV y carta de presentación a cada puesto para
-que llegues como el mejor candidato posible. Node.js, TypeScript, Express, Supabase, agentes LLM,
-scraping y autofill de ATS.
 
 ### Charlas y publicaciones
 
