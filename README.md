@@ -13,7 +13,7 @@ shipping, so that knowledge turns into tools people actually use.
 
 ## Currently building
 
-[![Ray — tu agente de búsqueda laboral](assets/ray-banner-wide.png)](https://www.rayagent.io)
+[![Ray — tu agente de búsqueda laboral](assets/ray-banner-conexiones.png)](https://www.rayagent.io)
 
 **[Ray](https://www.rayagent.io)** — A job-search agent: you build your profile in a single call and Ray brings you
 opportunities tailored to you, matching your profile against open roles. Voice agents, LLMs, recommendations,
@@ -74,7 +74,7 @@ gente use de verdad.
 
 ### En qué estoy trabajando
 
-[![Ray — tu agente de búsqueda laboral](assets/ray-banner-wide.png)](https://www.rayagent.io)
+[![Ray — tu agente de búsqueda laboral](assets/ray-banner-conexiones.png)](https://www.rayagent.io)
 
 **[Ray](https://www.rayagent.io)** — Un agente de búsqueda laboral: armás tu perfil en una llamada y Ray te trae
 oportunidades a tu medida, cruzando tu perfil con las ofertas abiertas. Agentes de voz, LLMs, recomendaciones,
